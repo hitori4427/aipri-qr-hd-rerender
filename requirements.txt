@@ -1,0 +1,5 @@
+zxing-cpp
+qrcode
+opencv-python
+Pillow
+numpy
